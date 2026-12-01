@@ -42,6 +42,6 @@
 <!-- - [![Telegram](https://static.is26.com/tmp/icons/telegram2.svg)](https://t.me/phinsin666)[Telegram Channel](https://t.me/phinsin666) -->
 <!-- - [![Mail](https://static.is26.com/tmp/icons/gmail.svg)](mailto:wenchen.post@gmail.com)[Mail: Phinsin](mailto:wenchen.post@gmail.com) -->
 
-![Metrics](/github-metrics.svg)
+<!-- [Metrics](/github-metrics.svg) -->
 
 
